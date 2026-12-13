@@ -1,0 +1,13 @@
+{
+  "allowed_realms": [
+    "gno.land/r/edwin/idox_rooms",
+    "gno.land/r/edwin/idox"
+  ],
+  "allowed_funcs": [
+    "PostPublic",
+    "ApproveMilestone",
+    "RejectMilestone"
+  ],
+  "max_single_send_ugnot": 100000,
+  "daily_spend_cap_ugnot": 500000
+}
